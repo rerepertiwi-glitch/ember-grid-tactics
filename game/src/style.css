@@ -1,0 +1,20 @@
+/* style.css — the page is a dark riverbank; the canvas is the whole game. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: radial-gradient(1200px 700px at 85% -10%, #4a2c3a 0%, #232038 55%, #141222 100%);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px; padding: 14px;
+}
+#game {
+  width: min(1280px, 98vw); height: auto; aspect-ratio: 1280 / 800;
+  border-radius: 14px; cursor: pointer;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 209, 102, 0.25);
+}
+#fallback {
+  max-width: 900px; margin: 0; text-align: center;
+  color: #b8a888; font-size: 14px; line-height: 1.5;
+}
